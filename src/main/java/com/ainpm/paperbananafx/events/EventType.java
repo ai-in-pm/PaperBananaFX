@@ -1,0 +1,19 @@
+package com.ainpm.paperbananafx.events;
+
+public enum EventType {
+    SESSION_STARTED,
+    TRANSCRIPT_PARTIAL,
+    ASSISTANT_ACK,
+    CHAT_STREAM,
+    USER_MESSAGE,
+    UPLOAD_ADDED,
+    REFERENCES_READY,
+    PLAN_READY,
+    STYLE_READY,
+    PREVIEW_READY,
+    CRITIQUE_READY,
+    METRICS_UPDATED,
+    AGENT_STATUS,
+    SESSION_COMPLETED,
+    SESSION_INTERRUPTED
+}

@@ -1,0 +1,10 @@
+{
+  "speechProvider": "mock",
+  "modelProvider": "mock",
+  "baseUrl": "https://api.openai.com",
+  "apiKeyEnvVar": "OPENAI_API_KEY",
+  "modelName": "gpt-4o-mini",
+  "requestTimeoutMs": 12000,
+  "maxRetries": 2,
+  "storageDir": "%APPDATA%/PaperBananaFX/sessions"
+}
